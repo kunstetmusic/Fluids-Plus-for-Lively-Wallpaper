@@ -34,7 +34,9 @@ https://github.com/haxiomic/GPU-Fluid-Experiments
 
 ## Credits
 
-Pictures, fonts and the original projects are listed in [CREDITS.md](CREDITS.md).
+Based on the original [WebGL Fluid Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation) by Pavel Dobryakov (PavelDoGreat).
+
+Pictures, fonts and all other sources are listed in [CREDITS.md](CREDITS.md).
 
 ## License
 
