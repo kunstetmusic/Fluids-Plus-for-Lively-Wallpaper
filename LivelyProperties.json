@@ -1,0 +1,24 @@
+{
+  "hint": {
+    "type": "label",
+    "value": "The sliders have moved out! Point your mouse at the corner of your wallpaper and press the gear."
+  },
+  "menuCorner": {
+    "type": "dropdown",
+    "value": 0,
+    "text": "Where the gear lives",
+    "items": ["Top right", "Top left", "Bottom right", "Bottom left"]
+  },
+  "imgSelect": {
+    "type": "folderDropdown",
+    "value": "Fluids.mp4",
+    "text": "Background picture or video",
+    "filter": "*.mp4|*.webm|*.png|*.jpg",
+    "folder": "wallpapers"
+  },
+  "presetCode": {
+    "type": "textbox",
+    "value": "",
+    "text": "Preset code (paste to load a look)"
+  }
+}

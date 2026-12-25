@@ -1,0 +1,17 @@
+{
+  "AppVersion": "1.0.0.0",
+  "Title": "Fluids+",
+  "Thumbnail": "thumbnail.jpg",
+  "Preview": "preview.gif",
+  "Desc": "Glowing ink you can stir with the mouse: ghosts, flames, water, black holes and music, with nine complete looks and a menu inside the wallpaper.",
+  "Author": "PavelDoGreat (ft. K.E.M.)",
+  "License": "MIT",
+  "Contact": "https://github.com/kunstetmusic/Fluids-Plus-for-Lively-Wallpaper",
+  "Type": 2,
+  "FileName": "fluid.html",
+  "Arguments": null,
+  "IsAbsolutePath": false,
+  "Id": null,
+  "Tags": null,
+  "Version": 0
+}
